@@ -1,0 +1,18 @@
+{
+  "name": "myplanner",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MyPlanner : l'app et son petit serveur qui garde la clé API Claude",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20.12"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.23.0",
+    "sharp": "^0.35.6"
+  }
+}

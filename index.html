@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MyPlanner</title>
+<meta name="description" content="Planner personnel pour tablette : journée, semaine, notes, habitudes et objectifs.">
+<meta name="theme-color" content="#b8147a">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="MyPlanner">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Doto:wght@700;900&family=Outfit:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav id="nav" aria-label="Navigation">
+  <div class="logo"><i class="orb big"></i><div><b id="appname">MyPlanner</b><small id="tagline">Mon 2027</small></div></div>
+  <a href="#aujourdhui"><span class="ni" data-i="layout"></span>Dashboard</a>
+  <a href="#semaine"><span class="ni" data-i="cal"></span><span class="nl" data-s="Semaine">Ma semaine</span></a>
+  <a href="#notes"><span class="ni" data-i="note"></span>Notes</a>
+  <a href="#coachs"><span class="ni" data-i="chat"></span>Coachs</a>
+  <a href="#objectifs"><span class="ni" data-i="target"></span>Objectifs</a>
+  <a href="#anniversaires"><span class="ni" data-i="cake"></span><span class="nl" data-s="Anniv.">Anniversaires</span></a>
+  <a href="#loisirs"><span class="ni" data-i="film"></span>Loisirs</a>
+  <a href="#moi"><span class="ni" data-i="user"></span>Moi</a>
+  <p class="stat" id="stat"><i></i><span>Chargement…</span></p>
+</nav>
+<main id="main"><div id="view"><p class="banner">Chargement de ton planner…</p></div></main>
+<div id="modal" class="modal" hidden></div>
+<div id="ntf" role="status" aria-live="polite"></div>
+<script src="app.js"></script>
+</body>
+</html>

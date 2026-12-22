@@ -1,0 +1,5 @@
+node_modules/
+.env
+.DS_Store
+# tes objectifs perso (fichier d'import) : ils restent sur ton ordinateur
+objectifs-et-compteurs.json
